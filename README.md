@@ -1,12 +1,12 @@
 # Nginx Static Website Deployment
 
+## Project Page URL
+
+https://roadmap.sh/projects/nginx-static-site
 ## Project Overview
 
 Deployed a static website on an AWS EC2 Ubuntu server using Nginx. Automated website deployment using rsync and Bash scripting.
 
-## Project Page URL
-
-https://roadmap.sh/projects/nginx-static-site
 
 ## Technologies Used
 
